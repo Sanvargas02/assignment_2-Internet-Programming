@@ -10,7 +10,7 @@ import math
 import cgi
 import cgitb
 
-
+# Enable CGI error reporting for debugging
 cgitb.enable()
 
 def calculate_result(a, b, c):
